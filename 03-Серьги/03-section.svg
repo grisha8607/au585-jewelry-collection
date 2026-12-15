@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680">
+ <defs>
+ <marker id="arrow" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto-start-reverse"><path d="M7 3.5L0 0L0 7Z" fill="#397776"/></marker>
+ <style>
+ text{font-family:Arial,sans-serif;fill:#12383a}.small{font-size:15px}.dim{font-size:14px;fill:#397776}.d{stroke:#397776;stroke-width:1.6;marker-start:url(#arrow);marker-end:url(#arrow)}.metal{fill:#dab775;stroke:#8c632e;stroke-width:2}.center{stroke:#397776;stroke-dasharray:6 4}.head{font-size:20px;font-weight:bold}
+ </style>
+ </defs>
+ <rect width="1040" height="680" fill="#f3f0e5"/>
+ <text x="54" y="58" font-size="16" letter-spacing="3">WORKSHOP  /  AU585  /  PIECE 03</text>
+ <text x="54" y="104" font-size="38" font-weight="bold">Baguette huggie</text>
+ <text x="54" y="133" font-size="16">Section details • dimensions in millimetres • diagrammatic; refer to the Blender geometry</text>
+ <line x1="54" y1="153" x2="986" y2="153" stroke="#92acab"/>
+ <text class="head" x="55" y="194">A  |  Transverse bezel</text>
+ <text class="head" x="540" y="194">B  |  Hinge stack along pin</text>
+ <path class="metal" d="M105 255H145V381H184V468H105Z M350 255H310V381H271V468H350Z"/>
+ <path d="M150 274L173 241H282L305 274L280 324H175Z" fill="#257855" stroke="#16553d" stroke-width="2"/>
+ <line x1="149" y1="330" x2="305" y2="330" class="d"/>
+ <text x="190" y="351" class="dim">2.00 stone</text>
+ <line x1="147" y1="374" x2="307" y2="374" class="d"/>
+ <text x="183" y="370" class="dim">2.11 seat</text>
+ <line x1="186" y1="424" x2="269" y2="424" class="d"/>
+ <text x="192" y="447" class="dim">1.53 relief</text>
+ <text x="67" y="505" class="small">Longitudinal: 4.00 stone / 4.11 provisional recess</text>
+ <text x="67" y="530" class="small">3.54 relief leaves ledges and gold over both ends.</text>
+ <g transform="translate(560 236)">
+ <rect x="14" y="48" width="63" height="110" rx="8" class="metal"/>
+ <rect x="89" y="48" width="90" height="110" rx="8" class="metal"/>
+ <rect x="191" y="48" width="63" height="110" rx="8" class="metal"/>
+ <rect x="2" y="92" width="264" height="21" rx="3" fill="#87a9a4" stroke="#397776"/>
+ <line class="center" x1="-5" y1="103" x2="274" y2="103"/>
+ <text x="58" y="25" class="small">Front knuckle between rear ears</text>
+ <line class="d" x1="14" y1="180" x2="254" y2="180"/>
+ <text x="75" y="204" class="dim">2.44 overall nominal</text>
+ <text x="0" y="231" class="small">0.91 centre / 0.64 ears / 0.125 gaps</text>
+ <text x="0" y="255" class="small">Ø0.60 bore proxy; ream coaxially after casting.</text>
+ <text x="0" y="279" class="small">Fit a removable or riveted bench-selected pin.</text>
+ </g>
+ <line x1="54" y1="564" x2="986" y2="564" stroke="#92acab"/>
+ <text class="head" x="54" y="603">Upper closure</text>
+ <text class="small" x="54" y="632">Ø0.65 post envelope / Ø0.50 pilot; machine and fit supplier-selected latch before use.</text>
+ <text class="small" x="54" y="656">Catch/retention shown as envelopes only. No spring force, wear or snap performance is represented.</text>
+</svg>
