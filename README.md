@@ -17,3 +17,8 @@ A three-piece jewelry collection designed for a jeweler's workshop in 585 gold. 
 - [Mesh verification report](Отчёт%20STL.json) records the digital checks. The five STL exports each have one closed shell and no detected self-intersections.
 
 Before casting, fit the actual stones and chain, have the caster specify shrinkage and sprues, and prototype the earring hinge and latch in metal before setting stones. The optional gate on the ring is a starting point for the caster, not a validated casting setup. The Blender earring hardware shows the assembly concept, not a tested locking mechanism.
+
+---
+
+**Grigor Apinyan** · Available for remote work and freelance projects  
+[apinyangrigor@gmail.com](mailto:apinyangrigor@gmail.com) · [LinkedIn](https://www.linkedin.com/in/grigor-apinyan-967949444/)
